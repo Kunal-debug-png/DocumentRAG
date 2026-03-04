@@ -1,0 +1,226 @@
+{
+  "type": "object",
+  "properties": {
+
+    "conflicts_detected": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field":       { "type": "string" },
+          "description": { "type": "string" },
+          "locations":   { "type": "array", "items": { "type": "string" } },
+          "resolution":  { "type": "string" }
+        }
+      }
+    },
+
+    "missing_fields": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "warnings": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "confidence_overall": {
+      "type": "string",
+      "enum": ["low", "medium", "high"]
+    },
+
+    "parties_and_premises": {
+      "type": "object",
+      "properties": {
+        "address":                 { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "unit":                    { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "landlord":                { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "tenant":                  { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "dba_name":                { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "leased_area_sf":          { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "remeasurement_provision": { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "security_deposit":        { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "guarantor":               { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+      }
+    },
+
+    "key_dates": {
+      "type": "object",
+      "properties": {
+        "lease_term_months":         { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "lease_term_notes":          { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "free_rent_months":          { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "tenant_allowance":          { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "deadline_to_submit_plans":  { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "deadline_to_apply_permits": { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "tenant_possession_date":    { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "possession_before_permits": { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "landlord_delivery_date":    { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "rent_commencement_date":    { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+      }
+    },
+
+    "options": {
+      "type": "object",
+      "properties": {
+        "renewal_options": {
+          "type": "object",
+          "properties": {
+            "number_of_options": { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "term_years":        { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "type":              { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "earliest_notice":   { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "latest_notice":     { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "tenant_initiates":  { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "notes":             { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+          }
+        },
+        "early_termination": {
+          "type": "object",
+          "properties": {
+            "description":  { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "sales_kickout":{ "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "co_tenancy":   { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+          }
+        },
+        "other_options": {
+          "type": "object",
+          "properties": {
+            "contraction_option": { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "expansion_option":   { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "purchase_option":    { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+          }
+        }
+      }
+    },
+
+    "sublease_and_assignment": {
+      "type": "object",
+      "properties": {
+        "written_notice":     { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "ll_consent_terms":   { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "rent_profits_pct":   { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "third_party":        { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "affiliates":         { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "change_of_control":  { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "recapture_of_space": { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "processing_fee":     { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "other":              { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "notes":              { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+      }
+    },
+
+    "tenant_insurance": {
+      "type": "object",
+      "properties": {
+        "general_liability":     { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "property":              { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "workers_comp":          { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "auto":                  { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "business_interruption": { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "employer_liability":    { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+      }
+    },
+
+    "signage_and_permitted_use": {
+      "type": "object",
+      "properties": {
+        "design_standards_attached":    { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "approval":                     { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "description_and_types":        { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "removal_repair_replacement":   { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "permitted_use_exclusive_use":  { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "radius_restriction_exclusive": { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+      }
+    },
+
+    "rent": {
+      "type": "object",
+      "properties": {
+        "minimum_base_rent": {
+          "type": "object",
+          "properties": {
+            "annual":     { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "monthly":    { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+            "annual_psf": { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+          }
+        },
+        "percentage_rent_details": { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "late_fee_method":         { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "late_fee_pct":            { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "grace_period":            { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "notes":                   { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "holdover_permitted":      { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "holdover_fee":            { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "holdover_damages":        { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "total_rent_table": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "period":     { "type": "string" },
+              "annual":     { "type": "number" },
+              "monthly":    { "type": "number" },
+              "annual_psf": { "type": "number" },
+              "source":     { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+
+    "cam": {
+      "type": "object",
+      "properties": {
+        "pro_rata_share":         { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "cap":                    { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "cap_type":               { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "expense_stop":           { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "denominator_definition": { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "base_year":              { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "admin_fee":              { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "admin_exclusions":       { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "gross_up_provision":     { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "reconciliation":         { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "payment_frequency":      { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "audit_rights":           { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "inclusions":             { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "exclusions":             { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "notes":                  { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+      }
+    },
+
+    "taxes": {
+      "type": "object",
+      "properties": {
+        "included_in_operating":  { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "pro_rata_share_pct":     { "type": "object", "properties": { "value": { "type": "number" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "payment_frequency":      { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "audit_rights":           { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "denominator_definition": { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "right_to_contest":       { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "base_year":              { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "paid_to_tax_authority":  { "type": "object", "properties": { "value": { "type": "boolean" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "first_year_estimate":    { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+      }
+    },
+
+    "default": {
+      "type": "object",
+      "properties": {
+        "monetary_notice_and_cure":     { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "non_monetary_notice_and_cure": { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } },
+        "notes":                        { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+      }
+    },
+
+    "special_compliance_provisions": {
+      "type": "object",
+      "properties": {
+        "statement": { "type": "object", "properties": { "value": { "type": "string" }, "source": { "type": "string" }, "confidence": { "type": "string" }, "note": { "type": "string" } } }
+      }
+    }
+
+  }
+}

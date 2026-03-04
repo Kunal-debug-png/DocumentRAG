@@ -1,0 +1,632 @@
+{
+  "parties_and_premises": {
+    "address": {
+      "value": "5441 Main Street",
+      "source": "Page 3, Section 2.2",
+      "confidence": "high",
+      "note": "City listed as Spring Hill, Tennessee in document header and multiple other sections."
+    },
+    "unit": {
+      "value": "Suite 4",
+      "source": "Page 3, Section 2.2",
+      "confidence": "high",
+      "note": "null"
+    },
+    "landlord": {
+      "value": "Sell Family Partners",
+      "source": "Page 2, Section 1.1 B",
+      "confidence": "high",
+      "note": "null"
+    },
+    "tenant": {
+      "value": "Ryan Hall and Danielle Macca Hall",
+      "source": "Page 2, Section 1.1 D",
+      "confidence": "high",
+      "note": "null"
+    },
+    "dba_name": {
+      "value": "Nelly's Italian Cafe",
+      "source": "Page 2, Section 1.1 F",
+      "confidence": "high",
+      "note": "null"
+    },
+    "leased_area_sf": {
+      "value": 1200,
+      "source": "Page 2, Section 1.1 N; Page 3, Section 2.2",
+      "confidence": "high",
+      "note": "null"
+    },
+    "remeasurement_provision": {
+      "value": "null",
+      "source": "null",
+      "confidence": "low",
+      "note": "Not explicitly stated in the document."
+    },
+    "security_deposit": {
+      "value": 1900,
+      "source": "Page 2, Section 1.1 O",
+      "confidence": "high",
+      "note": "null"
+    },
+    "guarantor": {
+      "value": "Ryan Hall and Danielle Macca Hall",
+      "source": "Page 20, Guarantors Signature Block",
+      "confidence": "high",
+      "note": "The guarantors are the same individuals as the Tenant."
+    }
+  },
+  "key_dates": {
+    "lease_term_months": {
+      "value": 60,
+      "source": "Page 2, Section 1.1 G; Page 24, Exhibit C",
+      "confidence": "high",
+      "note": "Explicitly stated as Five (5) YEARS. 5 years is equal to 60 months."
+    },
+    "lease_term_notes": {
+      "value": "Five (5) years with two (2) three-year renewal options.",
+      "source": "Page 2, Section 1.1 H; Page 26, Exhibit E",
+      "confidence": "high",
+      "note": "null"
+    },
+    "free_rent_months": {
+      "value": 0,
+      "source": "Page 24, Exhibit C",
+      "confidence": "medium",
+      "note": "No free rent period is mentioned. Rent formally commences April 1, 2014, and Tenant must pay advance rental for April 2014."
+    },
+    "tenant_allowance": {
+      "value": 0,
+      "source": "Page 27, Exhibit F; Page 19, Article 52",
+      "confidence": "medium",
+      "note": "No tenant improvement allowance is mentioned; the premises are delivered as a vanilla shell 'AS IS' and Tenant builds out at its sole expense."
+    },
+    "deadline_to_submit_plans": {
+      "value": "Within ten (10) working days of final execution",
+      "source": "Page 23, Exhibit B",
+      "confidence": "high",
+      "note": "null"
+    },
+    "deadline_to_apply_permits": {
+      "value": "null",
+      "source": "null",
+      "confidence": "low",
+      "note": "Tenant is required to secure a building permit per Exhibit B, but no explicit deadline for the application itself is provided."
+    },
+    "tenant_possession_date": {
+      "value": "Immediate Possession",
+      "source": "Page 2, Section 1.1 I",
+      "confidence": "medium",
+      "note": "Listed as 'Immediate Possession' under the Tentative Date for Delivery of Leased Premises to Tenant."
+    },
+    "possession_before_permits": {
+      "value": true,
+      "source": "Page 2, Section 1.1 I; Page 23, Exhibit B",
+      "confidence": "low",
+      "note": "Assumed true as delivery date is 'Immediate Possession' and Tenant has 10 days after execution to submit plans for permits."
+    },
+    "landlord_delivery_date": {
+      "value": "Immediate Possession",
+      "source": "Page 2, Section 1.1 I",
+      "confidence": "medium",
+      "note": "Listed as 'Immediate Possession' under the Tentative Date for Delivery of Leased Premises to Tenant."
+    },
+    "rent_commencement_date": {
+      "value": "April 1, 2014",
+      "source": "Page 2, Section 1.1 J",
+      "confidence": "high",
+      "note": "null"
+    }
+  },
+  "options": {
+    "renewal_options": {
+      "number_of_options": {
+        "value": 2,
+        "source": "Page 2, Section 1.1.H; Page 26, Exhibit E",
+        "confidence": "high",
+        "note": "Two additional periods."
+      },
+      "term_years": {
+        "value": 3,
+        "source": "Page 2, Section 1.1.H; Page 26, Exhibit E",
+        "confidence": "high",
+        "note": "Three years per option."
+      },
+      "type": {
+        "value": "Negotiated",
+        "source": "Page 26, Exhibit E",
+        "confidence": "high",
+        "note": "Rent to be negotiated at the time of renewal, not to be less than the year three initial term base rate."
+      },
+      "earliest_notice": {
+        "value": "6 months prior to expiration",
+        "source": "Page 26, Exhibit E",
+        "confidence": "high",
+        "note": "Notice not more than six (6) months prior to expiration."
+      },
+      "latest_notice": {
+        "value": "3 months prior to expiration",
+        "source": "Page 26, Exhibit E",
+        "confidence": "high",
+        "note": "Notice not less than three (3) months prior to expiration."
+      },
+      "tenant_initiates": {
+        "value": true,
+        "source": "Page 26, Exhibit E",
+        "confidence": "medium",
+        "note": "The lease contains unusual phrasing: 'the Tenant shall give to the Landlord written notice of its election not to extend or renew'. However, the subsequent sentence says rent shall be negotiated, implying an active renewal mechanism rather than strict auto-renewal."
+      },
+      "notes": {
+        "value": "If Landlord and Tenant fail to agree on the rental rate, the Lease shall terminate at the end of the initial term.",
+        "source": "Page 26, Exhibit E",
+        "confidence": "high",
+        "note": "Discrepancy noted in notice phrasing vs intent."
+      }
+    },
+    "early_termination": {
+      "description": {
+        "value": "null",
+        "source": "null",
+        "confidence": "low",
+        "note": "No standard early termination right found."
+      },
+      "sales_kickout": {
+        "value": "null",
+        "source": "null",
+        "confidence": "low",
+        "note": "Not found in lease."
+      },
+      "co_tenancy": {
+        "value": "null",
+        "source": "null",
+        "confidence": "low",
+        "note": "Not found in lease."
+      }
+    },
+    "other_options": {
+      "contraction_option": {
+        "value": false,
+        "source": "null",
+        "confidence": "low",
+        "note": "Not found in lease."
+      },
+      "expansion_option": {
+        "value": false,
+        "source": "null",
+        "confidence": "low",
+        "note": "Not found in lease."
+      },
+      "purchase_option": {
+        "value": false,
+        "source": "null",
+        "confidence": "low",
+        "note": "Not found in lease."
+      }
+    }
+  },
+  "sublease_and_assignment": {
+    "written_notice": {
+      "value": true,
+      "source": "Page 11, Section 21.1",
+      "confidence": "high",
+      "note": "Prior written consent of Landlord is required."
+    },
+    "ll_consent_terms": {
+      "value": "Requires prior written consent of Landlord.",
+      "source": "Page 11, Section 21.1",
+      "confidence": "high",
+      "note": "Lease does not contain standard 'not unreasonably withheld' language."
+    },
+    "rent_profits_pct": {
+      "value": 0,
+      "source": "null",
+      "confidence": "low",
+      "note": "No profit sharing language found."
+    },
+    "third_party": {
+      "value": true,
+      "source": "Page 11, Section 21.1",
+      "confidence": "high",
+      "note": "General prohibition on transfer or assignment applies to third parties."
+    },
+    "affiliates": {
+      "value": false,
+      "source": "null",
+      "confidence": "low",
+      "note": "No explicit carve-out or permitted transfer language for affiliates."
+    },
+    "change_of_control": {
+      "value": true,
+      "source": "Page 11, Section 21.4",
+      "confidence": "high",
+      "note": "If control of Tenant or Tenant's business changes, Landlord may declare it a default with 15 days prior written notice."
+    },
+    "recapture_of_space": {
+      "value": false,
+      "source": "null",
+      "confidence": "low",
+      "note": "No recapture rights expressly found."
+    },
+    "processing_fee": {
+      "value": "Capped at $500.00",
+      "source": "Page 11, Section 21.5",
+      "confidence": "high",
+      "note": "Tenant agrees to reimburse Landlord for attorney's fees and costs incurred in processing and documenting transfer, capped at $500.00."
+    },
+    "other": {
+      "value": "Assumption of Obligations and Continuous Liability",
+      "source": "Page 11, Section 21.1 & 21.3",
+      "confidence": "high",
+      "note": "Transferee must assume all obligations in writing. Tenant remains fully liable unless expressly released by Landlord."
+    },
+    "notes": {
+      "value": "Any attempted assignment/subletting without consent is void.",
+      "source": "Page 11, Section 21.1",
+      "confidence": "high",
+      "note": "null"
+    }
+  },
+  "rent": {
+    "minimum_base_rent": {
+      "annual": {
+        "value": 20400,
+        "source": "Page 2, Section 1.1.K; Page 24, Exhibit C",
+        "confidence": "high",
+        "note": "Based on $17.00 / SF as explicitly stated in 1.1.K. Note that the first 6 months have a reduced rent of $1,200/month ($14,400 annualized)."
+      },
+      "monthly": {
+        "value": 1700,
+        "source": "Page 2, Section 1.1.K; Page 24, Exhibit C",
+        "confidence": "high",
+        "note": "Rent is $1,700/month for the primary term starting month 7. The first 6 months are $1,200/month."
+      },
+      "annual_psf": {
+        "value": 17,
+        "source": "Page 2, Section 1.1.K",
+        "confidence": "high",
+        "note": "Explicitly stated as $17.00 / SF base rental."
+      }
+    },
+    "percentage_rent_details": {
+      "value": "DELETED",
+      "source": "Page 2, Section 1.1.L",
+      "confidence": "high",
+      "note": "Percentage rental is explicitly marked as DELETED."
+    },
+    "late_fee_method": {
+      "value": "Percentage of monthly rental",
+      "source": "Page 4, Article 5(a)",
+      "confidence": "high",
+      "note": "Landlord may charge Tenant a five percent (5%) late payment charge if not made by the fifth day of the month."
+    },
+    "late_fee_pct": {
+      "value": 5,
+      "source": "Page 4, Article 5(a)",
+      "confidence": "high",
+      "note": "5% late payment charge."
+    },
+    "grace_period": {
+      "value": "5 days",
+      "source": "Page 4, Article 5(a)",
+      "confidence": "high",
+      "note": "Rent is due on the first day of the month; late fee applies if not made by the fifth day."
+    },
+    "notes": {
+      "value": "Advanced rental of $1,200 for April 2014 rent is required.",
+      "source": "Page 2, Section 1.1.P",
+      "confidence": "high",
+      "note": "Also past due rentals bear interest at the maximum rate allowed by Tennessee law (Article 5)."
+    },
+    "holdover_permitted": {
+      "value": true,
+      "source": "Page 17, Article 36",
+      "confidence": "high",
+      "note": "If Tenant remains in possession, Tenant shall be deemed occupying as a Tenant from year to year."
+    },
+    "holdover_fee": {
+      "value": "150% of the rental in effect at the time the Lease expired",
+      "source": "Page 17, Article 36",
+      "confidence": "high",
+      "note": "150% of the rental in effect at the time the Lease (or renewal period) expired."
+    },
+    "holdover_damages": {
+      "value": "null",
+      "source": "Page 17, Article 36",
+      "confidence": "low",
+      "note": "No separate holdover damages explicitly detailed outside of the 150% rent structure."
+    },
+    "total_rent_table": [
+      {
+        "period": "4/1/2014 - 9/31/2014",
+        "monthly": 1200,
+        "annual_psf": 12,
+        "source": "Page 24, Exhibit C"
+      },
+      {
+        "period": "10/1/2014 - 9/31/2015",
+        "monthly": 1700,
+        "annual_psf": 17,
+        "source": "Page 24, Exhibit C"
+      },
+      {
+        "period": "10/1/2015 - 9/31/2016",
+        "monthly": 1700,
+        "annual_psf": 17,
+        "source": "Page 24, Exhibit C"
+      },
+      {
+        "period": "10/1/2016 - 9/31/2017",
+        "monthly": 1751,
+        "annual_psf": 17.51,
+        "source": "Page 24, Exhibit C"
+      },
+      {
+        "period": "10/1/2017 - 9/31/2018",
+        "monthly": 1800,
+        "annual_psf": 18,
+        "source": "Page 24, Exhibit C"
+      },
+      {
+        "period": "10/1/2018 - 3/31/2019",
+        "monthly": 1860,
+        "annual_psf": 18.6,
+        "source": "Page 24, Exhibit C"
+      }
+    ]
+  },
+  "cam": {
+    "pro_rata_share": {
+      "value": 100,
+      "source": "Page 9, Section 17.4",
+      "confidence": "low",
+      "note": "Percentage is not explicitly stated as a number. Formula is Leased Premises Floor Area (1,200 SF) / Total Shopping Center gross leasable floor area."
+    },
+    "cap": {
+      "value": "null",
+      "source": "Document Wide",
+      "confidence": "low",
+      "note": "No CAM cap specified in the lease."
+    },
+    "cap_type": {
+      "value": "null",
+      "source": "Document Wide",
+      "confidence": "low",
+      "note": "No CAM cap type specified."
+    },
+    "expense_stop": {
+      "value": "null",
+      "source": "Document Wide",
+      "confidence": "low",
+      "note": "No expense stop specified."
+    },
+    "denominator_definition": {
+      "value": "Total number of square feet of gross leasable floor area in the Shopping Center",
+      "source": "Page 9, Section 17.4",
+      "confidence": "high",
+      "note": "Used as the denominator for calculating proportionate share."
+    },
+    "base_year": {
+      "value": false,
+      "source": "Document Wide",
+      "confidence": "high",
+      "note": "CAM is billed on a pro-rata share of actual expenses, not over a base year."
+    },
+    "admin_fee": {
+      "value": "15%",
+      "source": "Page 9, Section 17.3",
+      "confidence": "high",
+      "note": "Administrative and overhead costs equal to 15% of all of the foregoing operating expenses."
+    },
+    "admin_exclusions": {
+      "value": "null",
+      "source": "Page 9, Section 17.3",
+      "confidence": "low",
+      "note": "No specific exclusions from the 15% admin fee are listed."
+    },
+    "gross_up_provision": {
+      "value": "null",
+      "source": "Document Wide",
+      "confidence": "low",
+      "note": "No gross-up provision specified."
+    },
+    "reconciliation": {
+      "value": "Upon written request by Tenant",
+      "source": "Page 9, Section 17.5",
+      "confidence": "medium",
+      "note": "Landlord furnishes a statement showing total operating expenses and adjustments upon written request."
+    },
+    "payment_frequency": {
+      "value": "Monthly",
+      "source": "Page 9, Section 17.4",
+      "confidence": "high",
+      "note": "Payable in monthly installments in amounts estimated at any time and from time to time by Landlord."
+    },
+    "audit_rights": {
+      "value": "null",
+      "source": "Page 9, Section 17.5",
+      "confidence": "low",
+      "note": "Tenant can request an operating expense statement, but no formal audit right or procedure is explicitly granted."
+    },
+    "inclusions": {
+      "value": "Pest extermination, fire sprinkler alarm, trash, snow, ice, landscaping, utilities, lighting, signage, storm drainage, insurance, wages, personal property/social security/unemployment taxes, management fees, 15% admin fee.",
+      "source": "Page 9, Section 17.3",
+      "confidence": "high",
+      "note": "Detailed list of inclusions provided in Section 17.3."
+    },
+    "exclusions": {
+      "value": "null",
+      "source": "Document Wide",
+      "confidence": "low",
+      "note": "No specific CAM exclusions explicitly detailed."
+    },
+    "notes": {
+      "value": "CAM is estimated at $2/SF ($200/month) per Section 1.1.K, but Exhibit C shows $0 for CAM/Tax/Insurance for the first 18 months.",
+      "source": "Page 2, Section 1.1.K; Page 24, Exhibit C",
+      "confidence": "high",
+      "note": "Conflict between 1.1.K and Exhibit C rent table regarding the start date of CAM billing."
+    }
+  },
+  "taxes": {
+    "included_in_operating": {
+      "value": false,
+      "source": "Page 5, Article 7",
+      "confidence": "high",
+      "note": "Real estate taxes are separated under Article 7, though some specific taxes (unemployment, personal property) are in operating expenses."
+    },
+    "pro_rata_share_pct": {
+      "value": 100,
+      "source": "Page 5, Article 7(a)",
+      "confidence": "low",
+      "note": "Exact percentage not provided. Formula is Floor Area (1,200 SF) / total number of square feet of gross leasable floor area."
+    },
+    "payment_frequency": {
+      "value": "Monthly or upon billing",
+      "source": "Page 5, Article 7(b)",
+      "confidence": "high",
+      "note": "Paid in advance upon billing, or at Landlord's election, in monthly installments."
+    },
+    "audit_rights": {
+      "value": "null",
+      "source": "Document Wide",
+      "confidence": "low",
+      "note": "No explicit audit rights for taxes."
+    },
+    "denominator_definition": {
+      "value": false,
+      "source": "Page 5, Article 7(a)",
+      "confidence": "medium",
+      "note": "Schema requires a boolean. The actual document defines it as the total number of square feet of gross leasable floor area in the Shopping Center."
+    },
+    "right_to_contest": {
+      "value": "Landlord only",
+      "source": "Page 6, Article 7(c)",
+      "confidence": "medium",
+      "note": "Landlord may contest taxes. Tenant has no explicitly stated right to contest, and cannot withhold payments during a contest."
+    },
+    "base_year": {
+      "value": false,
+      "source": "Document Wide",
+      "confidence": "high",
+      "note": "Taxes are paid as a proportionate share from dollar one, not over a base year."
+    },
+    "paid_to_tax_authority": {
+      "value": false,
+      "source": "Page 5, Article 7(b)",
+      "confidence": "high",
+      "note": "Paid to Landlord, not directly to the taxing authority."
+    },
+    "first_year_estimate": {
+      "value": "$0 / $200 per month",
+      "source": "Page 2, Section 1.1.K; Page 24, Exhibit C",
+      "confidence": "medium",
+      "note": "Section 1.1.K estimates CAM/Tax/Insurance at $2/SF ($200/mo). Exhibit C indicates $0 is charged for CAM/Tax/Insurance until October 2015."
+    }
+  },
+  "tenant_insurance": {
+    "general_liability": {
+      "value": 1000000,
+      "source": "Article 19, Page 10",
+      "confidence": "high",
+      "note": "Broad Form Comprehensive Liability Insurance with minimum limits of not less than $1,000,000 for personal injury or death and $1,000,000 for property damage per occurrence."
+    },
+    "property": {
+      "value": "Full insurable value",
+      "source": "Article 19, Page 10",
+      "confidence": "high",
+      "note": "Must cover full insurable value of Tenant's stock in trade, machinery, equipment, fixtures, furniture, furnishings, and leasehold improvements against fire, extended coverage, vandalism, and malicious mischief. Plate glass insurance also required if installed."
+    },
+    "workers_comp": {
+      "value": "null",
+      "source": "Not explicitly required for Tenant in document",
+      "confidence": "low",
+      "note": "Article 17.3 mentions Worker's Compensation as part of Landlord's operating expenses, but it is not explicitly required of Tenant in the Tenant's Insurance section (Article 19)."
+    },
+    "auto": {
+      "value": 0,
+      "source": "Not mentioned",
+      "confidence": "low",
+      "note": "null"
+    },
+    "business_interruption": {
+      "value": "null",
+      "source": "Not mentioned",
+      "confidence": "low",
+      "note": "null"
+    },
+    "employer_liability": {
+      "value": 0,
+      "source": "Not mentioned",
+      "confidence": "low",
+      "note": "null"
+    }
+  },
+  "signage_and_permitted_use": {
+    "design_standards_attached": {
+      "value": false,
+      "source": "Section 27.3, Page 14",
+      "confidence": "high",
+      "note": "Section 27.3 states signage shall conform with such other sign design criteria as Landlord shall deliver to Tenant following the execution of this Lease, indicating they are not attached."
+    },
+    "approval": {
+      "value": "Prior written approval",
+      "source": "Section 27.3, Page 14",
+      "confidence": "high",
+      "note": "Drawings subject to Landlord's prior written approval as to size, nature, design and aesthetic properties."
+    },
+    "description_and_types": {
+      "value": "Individual letter type",
+      "source": "Section 27.3, Page 14",
+      "confidence": "high",
+      "note": "Tenant shall install a sign of individual letter type. No awning, canopy, advertising matter, or decoration permitted on windows, doors, or roof without prior written approval."
+    },
+    "removal_repair_replacement": {
+      "value": "Maintain in good condition and repair at all times",
+      "source": "Section 27.3, Page 15",
+      "confidence": "high",
+      "note": "Tenant agrees to maintain in good condition and repair at all times such sign, awning, canopy, decoration, lettering, advertising matter or other thing as may be approved by Landlord."
+    },
+    "permitted_use_exclusive_use": {
+      "value": "Pizza, Italian, Subs Sit Down and Take Out Restaurant",
+      "source": "Section 1.1M, Page 2 and Section 15.2, Page 8",
+      "confidence": "high",
+      "note": "Tenant shall not violate the terms of the Dollar General 'Exclusive Use Covenant' attached as Exhibit G. Any conflicting items must be removed."
+    },
+    "radius_restriction_exclusive": {
+      "value": "null",
+      "source": "Not mentioned",
+      "confidence": "low",
+      "note": "null"
+    }
+  },
+  "default": {
+    "monetary_notice_and_cure": {
+      "value": "None explicitly stated",
+      "source": "Article 5, Page 4 and Article 23(a)(ii), Page 12",
+      "confidence": "high",
+      "note": "Failure to pay when due constitutes default. Article 5 states Landlord may charge a 5% late payment charge or call a default if monthly rental is not made by the fifth day of the month."
+    },
+    "non_monetary_notice_and_cure": {
+      "value": "10 days",
+      "source": "Article 23(a)(iv), Page 12",
+      "confidence": "high",
+      "note": "10 days after written notice. If the nature of the failure cannot reasonably be cured within 10 days, Tenant is not in default if they commence the cure within the 10 days and diligently prosecute to completion."
+    },
+    "notes": {
+      "value": "Other default events include failure to commence business, discontinuance of business, and various bankruptcy or insolvency proceedings.",
+      "source": "Article 23, Page 12",
+      "confidence": "high",
+      "note": "null"
+    }
+  },
+  "special_compliance_provisions": {
+    "statement": {
+      "value": "Tenant agrees to comply with all laws, ordinances, orders and regulations affecting the use and occupancy of the Leased Premises and the cleanliness, safety and operation thereof. Tenant agrees to comply with the regulations and requirements of any insurance underwriter, inspection bureau or similar agency.",
+      "source": "Section 15.1, Page 8",
+      "confidence": "high",
+      "note": "Tenant also agrees to permit Landlord to comply with recommendations and requirements for the portion of Leased Premises furnished by Landlord."
+    }
+  },
+  "conflicts_detected": [],
+  "missing_fields": [],
+  "warnings": [],
+  "confidence_overall": "high"
+}
