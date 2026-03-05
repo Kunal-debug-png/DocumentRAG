@@ -8,6 +8,9 @@ from convert_to_csv import json_to_csv
 import vertexai
 from vertexai.generative_models import GenerativeModel, GenerationConfig, Part
 from google.oauth2 import service_account
+import threading
+from streamlit.runtime.scriptrunner import add_script_run_ctx
+from streamlit_autorefresh import st_autorefresh
 
 # Streamlit Page Configuration
 st.set_page_config(
@@ -100,6 +103,21 @@ if 'app_csv_data' not in st.session_state:
     st.session_state.app_filename = None
 if 'rag_pipeline' not in st.session_state:
     st.session_state.rag_pipeline = None
+if 'extraction_status' not in st.session_state:
+    st.session_state.extraction_status = "idle"  # idle, running, done, error
+
+def threaded_process(pdf_path, filename):
+    try:
+        csv_output_path = process_document(pdf_path)
+        with open(csv_output_path, "rb") as f:
+            st.session_state.app_csv_data = f.read()
+            st.session_state.app_filename = f"lease_summary_{filename}.csv"
+        st.session_state.extraction_status = "done"
+    except Exception as e:
+        print(f"Extraction Error: {e}")
+        st.session_state.extraction_status = "error"
+    finally:
+        os.remove(pdf_path)
 
 if uploaded_file is not None:
     st.info("Document loaded successfully.")
@@ -108,20 +126,37 @@ if uploaded_file is not None:
     
     with col1:
         st.subheader("1. Extract Lease Summary")
-        if st.button("Start AI Extraction"):
-            with st.spinner("Initializing AI pipeline..."):
+        
+        # Auto-refresh the UI every 5 seconds while extraction is ongoing
+        if st.session_state.extraction_status == "running":
+            st_autorefresh(interval=5000, key="extraction_refresh")
+            st.info("Extraction is running in the background... You can chat while waiting!")
+            st.spinner("Processing...")
+            
+        if st.session_state.extraction_status == "idle":
+            if st.button("Start AI Extraction"):
+                st.session_state.extraction_status = "running"
                 with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
                     tmp.write(uploaded_file.getvalue())
                     tmp_path = tmp.name
 
-                csv_output_path = process_document(tmp_path)
-                os.remove(tmp_path)
+                thread = threading.Thread(target=threaded_process, args=(tmp_path, uploaded_file.name))
+                add_script_run_ctx(thread)
+                thread.start()
+                st.rerun()
                 
+        if st.session_state.extraction_status == "done":
             st.success("Extraction Completed Successfully!")
-            
-            with open(csv_output_path, "rb") as f:
-                st.session_state.app_csv_data = f.read()
-                st.session_state.app_filename = f"lease_summary_{uploaded_file.name}.csv"
+            if st.button("Extract Another"):
+                st.session_state.extraction_status = "idle"
+                st.session_state.app_csv_data = None
+                st.rerun()
+                
+        if st.session_state.extraction_status == "error":
+            st.error("An error occurred during extraction. Check logs.")
+            if st.button("Retry Extraction"):
+                st.session_state.extraction_status = "idle"
+                st.rerun()
                 
         if st.session_state.app_csv_data is not None:
             st.download_button(
@@ -137,7 +172,7 @@ if uploaded_file is not None:
             if st.button("Build Search Index"):
                 with st.spinner("Parsing pages, chunking, and embedding..."):
                     from chat_rag import PageAwareRAGPipeline
-                    pipeline = PageAwareRAGPipeline(KEY_PATH, PROJECT_ID, LOCATION)
+                    pipeline = PageAwareRAGPipeline(KEY_PATH, PROJECT_ID, "us-central1")
                     
                     with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
                         tmp.write(uploaded_file.getvalue())

@@ -1,0 +1,8 @@
+streamlit
+google-cloud-storage
+google-cloud-aiplatform>=1.64.0
+google-auth
+pdfplumber
+faiss-cpu
+numpy
+streamlit-autorefresh
