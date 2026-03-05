@@ -5,4 +5,3 @@ google-auth
 pdfplumber
 faiss-cpu
 numpy
-streamlit-autorefresh
